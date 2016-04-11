@@ -1,7 +1,8 @@
 Below is a copy of the documentation from snortsnarf of the command line arguments. Credit of course belongs to 
 
-Jim Hoagland (hoagland@SiliconDefense.com)
-Stuart Staniford (stuart@SiliconDefense.com)
+Jim Hoagland (hoagland@SiliconDefense.com)<br>
+Stuart Staniford (stuart@SiliconDefense.com)<br>
+
 
 This is being used as a design reference for implementiing similar commands for snortsnarf2. Current intentions is not to follow them exactly, but at minimum to have all options available. These options will be specified in the Command Line Arguments page
 
