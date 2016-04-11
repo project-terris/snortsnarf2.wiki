@@ -4,6 +4,12 @@ Below is a list of the command line arguments used in snortsnarf2. They are sepe
 
 # Unimplemented Arguments
 
+| Argument      | Usage         
+| ------------- |:-------------:|
+| col 3 is      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
+
 `--DEBUG` :<br>
 Enables debug mode in snortsnarf2. Used for debug handling and verbose console output
 
